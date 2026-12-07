@@ -1,0 +1,5 @@
+figure { text-align: center; }
+figcaption { text-align: left; }
+.refs { margin-top: 6pt; padding-top: 4pt; border-top: 0.5pt solid #bbb; font-size: 8.3pt; line-height: 1.35; color: #333; }
+.refs p { margin: 0; }
+@page { size: A4; margin: 17mm 18mm 15mm 18mm; }

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 235" width="520" height="235" font-family="Helvetica Neue, Arial, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Test accuracy against parameter count for GCN hidden widths 32 to 256</title>
+<desc id="d">width 32: 6,632 parameters, 67.58% ± 0.03; width 64: 15,272 parameters, 69.22% ± 0.08; width 128: 38,696 parameters, 70.58% ± 0.11; width 256: 110,120 parameters, 70.82% ± 0.19</desc>
+<rect width="520" height="235" fill="#ffffff"/>
+<text x="6" y="16" font-size="11" fill="#666666">Test accuracy (%)</text>
+<line x1="46" x2="504" y1="191.0" y2="191.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="38" y="195.0" font-size="11" fill="#666666" text-anchor="end">67</text>
+<line x1="46" x2="504" y1="155.2" y2="155.2" stroke="#e7e7e7" stroke-width="1"/>
+<text x="38" y="159.2" font-size="11" fill="#666666" text-anchor="end">68</text>
+<line x1="46" x2="504" y1="119.4" y2="119.4" stroke="#e7e7e7" stroke-width="1"/>
+<text x="38" y="123.4" font-size="11" fill="#666666" text-anchor="end">69</text>
+<line x1="46" x2="504" y1="83.7" y2="83.7" stroke="#e7e7e7" stroke-width="1"/>
+<text x="38" y="87.7" font-size="11" fill="#666666" text-anchor="end">70</text>
+<line x1="46" x2="504" y1="47.9" y2="47.9" stroke="#e7e7e7" stroke-width="1"/>
+<text x="38" y="51.9" font-size="11" fill="#666666" text-anchor="end">71</text>
+<line x1="73.7" x2="73.7" y1="191" y2="195" stroke="#666666" stroke-width="1"/>
+<text x="73.7" y="208" font-size="11" fill="#666666" text-anchor="middle">5k</text>
+<line x1="159.8" x2="159.8" y1="191" y2="195" stroke="#666666" stroke-width="1"/>
+<text x="159.8" y="208" font-size="11" fill="#666666" text-anchor="middle">10k</text>
+<line x1="245.8" x2="245.8" y1="191" y2="195" stroke="#666666" stroke-width="1"/>
+<text x="245.8" y="208" font-size="11" fill="#666666" text-anchor="middle">20k</text>
+<line x1="359.6" x2="359.6" y1="191" y2="195" stroke="#666666" stroke-width="1"/>
+<text x="359.6" y="208" font-size="11" fill="#666666" text-anchor="middle">50k</text>
+<line x1="445.6" x2="445.6" y1="191" y2="195" stroke="#666666" stroke-width="1"/>
+<text x="445.6" y="208" font-size="11" fill="#666666" text-anchor="middle">100k</text>
+<line x1="46" x2="504" y1="191" y2="191" stroke="#666666" stroke-width="1"/>
+<text x="275.0" y="225" font-size="11" fill="#666666" text-anchor="middle">Trainable parameters (log scale)</text>
+<polyline points="108.8,170.2 212.3,111.6 327.8,62.9 457.6,54.3" fill="none" stroke="#257de0" stroke-opacity="0.45" stroke-width="2"/>
+<line x1="108.8" x2="108.8" y1="169.2" y2="171.3" stroke="#191919" stroke-width="1.5"/>
+<line x1="104.8" x2="112.8" y1="169.2" y2="169.2" stroke="#191919" stroke-width="1.5"/>
+<line x1="104.8" x2="112.8" y1="171.3" y2="171.3" stroke="#191919" stroke-width="1.5"/>
+<circle cx="108.8" cy="170.2" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="118.8" y="174.2" font-size="11.5" fill="#191919" text-anchor="start"><tspan font-weight="600">width 32</tspan> · 67.58%</text>
+<line x1="212.3" x2="212.3" y1="108.7" y2="114.4" stroke="#191919" stroke-width="1.5"/>
+<line x1="208.3" x2="216.3" y1="108.7" y2="108.7" stroke="#191919" stroke-width="1.5"/>
+<line x1="208.3" x2="216.3" y1="114.4" y2="114.4" stroke="#191919" stroke-width="1.5"/>
+<circle cx="212.3" cy="111.6" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="212.3" y="97.6" font-size="11.5" fill="#191919" text-anchor="middle"><tspan font-weight="600">width 64</tspan> · 69.22%</text>
+<line x1="327.8" x2="327.8" y1="59.0" y2="66.9" stroke="#191919" stroke-width="1.5"/>
+<line x1="323.8" x2="331.8" y1="59.0" y2="59.0" stroke="#191919" stroke-width="1.5"/>
+<line x1="323.8" x2="331.8" y1="66.9" y2="66.9" stroke="#191919" stroke-width="1.5"/>
+<circle cx="327.8" cy="62.9" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="327.8" y="48.9" font-size="11.5" fill="#191919" text-anchor="middle"><tspan font-weight="600">width 128</tspan> · 70.58%</text>
+<line x1="457.6" x2="457.6" y1="47.5" y2="61.1" stroke="#191919" stroke-width="1.5"/>
+<line x1="453.6" x2="461.6" y1="47.5" y2="47.5" stroke="#191919" stroke-width="1.5"/>
+<line x1="453.6" x2="461.6" y1="61.1" y2="61.1" stroke="#191919" stroke-width="1.5"/>
+<circle cx="457.6" cy="54.3" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="457.6" y="40.3" font-size="11.5" fill="#191919" text-anchor="middle"><tspan font-weight="600">width 256</tspan> · 70.82%</text>
+</svg>

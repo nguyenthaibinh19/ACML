@@ -1,0 +1,23 @@
+@page { size: A4; margin: 20mm 20mm 18mm 20mm; }
+html { font-family: "Helvetica Neue", Arial, sans-serif; font-size: 10.3pt; line-height: 1.4; color: #000; }
+body { margin: 0; }
+header#title-block-header { margin-bottom: 12pt; }
+h1.title { font-size: 17pt; margin: 0 0 4pt 0; font-weight: bold; }
+p.subtitle { font-size: 11pt; margin: 0 0 2pt 0; }
+p.author { font-size: 11pt; margin: 0; }
+h1 { font-size: 12.5pt; margin: 14pt 0 4pt 0; }
+h2 { font-size: 11pt; margin: 10pt 0 3pt 0; }
+p { margin: 0 0 7pt 0; }
+ul, ol { margin: 0 0 7pt 0; padding-left: 18pt; }
+li { margin-bottom: 2pt; }
+table { border-collapse: collapse; margin: 4pt 0 10pt 0; font-size: 9pt; }
+th, td { padding: 1.5pt 8pt 1.5pt 0; border-bottom: 0.5pt solid #bbb; white-space: nowrap; }
+thead th { border-bottom: 1pt solid #000; text-align: left; }
+table colgroup col { width: auto !important; }
+table caption { caption-side: bottom; font-size: 9pt; text-align: left; padding-top: 3pt; font-style: italic; }
+figure { margin: 6pt 0 10pt 0; break-inside: avoid; }
+figure img { max-width: 100%; }
+figcaption { font-size: 9pt; font-style: italic; margin-top: 2pt; }
+code { font-size: 9pt; font-family: Menlo, monospace; }
+h1, h2 { break-after: avoid; page-break-after: avoid; }
+table { break-inside: avoid; page-break-inside: avoid; }
